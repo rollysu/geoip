@@ -300,7 +300,15 @@
         "uri": "https://core.telegram.org/resources/cidr.txt"
       }
     },
-        {
+    {
+      "type": "text",
+      "action": "add",
+      "args": {
+        "name": "cloudflare",
+        "uri": "https://www.cloudflare.com/ips-v4/"
+      }
+    },
+    {
       "type": "maxmindGeoLite2ASNCSV",
       "action": "add",
       "args": {
