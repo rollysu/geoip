@@ -300,14 +300,6 @@
         "uri": "https://core.telegram.org/resources/cidr.txt"
       }
     },
-    {
-      "type": "text",
-      "action": "add",
-      "args": {
-        "name": "discord",
-        "uri": "https://raw.githubusercontent.com/GhostRooter0953/discord-voice-ips/refs/heads/master/voice_domains/discord-voice-ip-list"
-      }
-    },
         {
       "type": "maxmindGeoLite2ASNCSV",
       "action": "add",
